@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conferencia Universitaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Encabezado principal con título y resumen del evento -->
+    <header>
+        <h1>Conferencia Universitaria de Diseño Web</h1>
+        <p>Evento académico semestral dirigido a estudiantes y aspirantes a Ingeniería de Software en la Universidad Manuela Beltrán. Se llevará a cabo el 7 de agosto de 2025. ¡Regístrate y sé parte de este maravilloso evento!</p>
+    </header>
+
+    <!-- Menú de navegación accesible con aria-label -->
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="#informacion">Información</a></li>
+            <li><a href="#ponentes">Ponentes</a></li>
+            <li><a href="#registro">Registro</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal estructurado en secciones -->
+    <main>
+        <!-- Sección informativa del evento -->
+        <section id="informacion">
+            <h2>¿Qué es WebFutura?</h2>
+            <p>WebFutura es una conferencia universitaria centrada en el mundo del desarrollo web. A través de charlas, talleres y paneles, exploramos tecnologías como HTML5, CSS3, JavaScript moderno, frameworks frontend y backend, metodologías ágiles y mucho más.</p>
+            <p>El evento está diseñado tanto para estudiantes que están dando sus primeros pasos como para desarrolladores con experiencia que desean actualizarse y expandir su red profesional.</p>
+            <ul>
+                <li>Charlas inspiradoras de expertos</li>
+                <li>Talleres prácticos con guías paso a paso</li>
+                <li>Certificado de participación</li>
+                <li>Espacios para networking con empresas invitadas</li>
+            </ul>
+            <img src="assets/Auditorio_conferencia.jpeg" alt="Auditorio lleno de desarrolladores web durante una conferencia">
+        </section>
+
+        <!-- Sección de ponentes destacados utilizando las estiquetas section para agrupar el contenido de los ponentes y article para el contenido de cada ponente el cual puede ser entendido de manera independiente -->
+        <section id="ponentes">
+            <h2>Ponentes destacados</h2>
+
+            <article>
+                <h3>Laura Gómez - Desarrolladora Frontend</h3>
+                <p>Laura es especialista en accesibilidad digital con más de 8 años de experiencia. Su charla se enfocará en cómo crear experiencias inclusivas usando HTML semántico, ARIA y buenas prácticas de diseño responsive.</p>
+                <ul>
+                    <li>Miembro del W3C Web Accessibility Initiative</li>
+                    <li>Conferencista internacional</li>
+                    <li>Autora del libro “Diseño Web Inclusivo”</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Carlos Rivera - Backend Engineer</h3>
+                <p>Carlos lidera equipos de desarrollo backend en startups tecnológicas. Su intervención incluirá casos reales sobre arquitecturas escalables con Node.js, control de versiones y pruebas automatizadas.</p>
+                <ul>
+                    <li>Especialista en DevOps y CI/CD</li>
+                    <li>Contribuyente en proyectos open source</li>
+                    <li>Mentor de comunidades estudiantiles</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Mariana López - Diseñadora UX/UI</h3>
+                <p>Mariana compartirá su experiencia diseñando interfaces centradas en el usuario con Figma y principios de diseño emocional.</p>
+                <ul>
+                    <li>Consultora para agencias digitales</li>
+                    <li>Docente universitaria en diseño de interacción</li>
+                    <li>Fundadora de la comunidad “Diseña Libre”</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Información complementaria dentro de <aside> -->
+        <aside>
+            <h2>¿Sabías que...?</h2>
+            <p>El 88% de los usuarios no regresan a un sitio web si tienen una mala experiencia. En WebFutura aprenderás cómo evitarlo con buenas prácticas de diseño y desarrollo.</p>
+        </aside>
+
+        <!-- Formulario de registro accesible -->
+        <section id="registro">
+            <h2>Formulario de registro</h2>
+            <form>
+                <!-- Cada input está correctamente asociado con un label -->
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="mensaje">Mensaje o comentarios:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿Qué esperas aprender?"></textarea>
+
+                <!-- Botón con aria-label para claridad en lectores de pantalla -->
+                <button type="submit" aria-label="Enviar formulario de registro">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pie de página con derechos de autor y enlace útil -->
+    <footer>
+        <p>&copy; 2025 ConUni | Todos los derechos reservados.</p> 
+        <p><a href="#top">Volver arriba</a></p>
+    </footer>
+</body>
+</html>
